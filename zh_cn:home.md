@@ -31,9 +31,17 @@
 - [添加一件远程武器（开发中）](https://github.com/Silk-MC/Silk-API/wiki/placeholder)
 - [让物品使用自定义的附魔列表（开发中）](https://github.com/Silk-MC/Silk-API/wiki/placeholder)
 - [让物品具有套装效果（开发中）](https://github.com/Silk-MC/Silk-API/wiki/placeholder)
+- [设置物品的自定义属性（开发中）](https://github.com/Silk-MC/Silk-API/wiki/placeholder)
 
 ## 方块
-- [（开发中）](https://github.com/Silk-MC/Silk-API/wiki/placeholder)
+- [添加一个方块（开发中）](https://github.com/Silk-MC/Silk-API/wiki/placeholder)
+	- [添加一个可种植块（开发中）](https://github.com/Silk-MC/Silk-API/wiki/placeholder)
+	- [添加一个可传播泥土块（开发中）](https://github.com/Silk-MC/Silk-API/wiki/placeholder)
+	- [添加一个感染源块（开发中）](https://github.com/Silk-MC/Silk-API/wiki/placeholder)
+	- [添加一个枝干块（开发中）](https://github.com/Silk-MC/Silk-API/wiki/placeholder)
+	- [添加一个液体容器块（开发中）](https://github.com/Silk-MC/Silk-API/wiki/placeholder)
+- [设置方块的自定义属性（开发中）](https://github.com/Silk-MC/Silk-API/wiki/placeholder)
+- [用于实现其他功能的拓展方块标签（开发中）](https://github.com/Silk-MC/Silk-API/wiki/placeholder)
 
 ## 实体
 - [（开发中）](https://github.com/Silk-MC/Silk-API/wiki/placeholder)
