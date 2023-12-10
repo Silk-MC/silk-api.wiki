@@ -15,7 +15,7 @@
 ## 构建项目
 - [了解 Fabric 开发](https://fabricmc.net/wiki/zh_cn:tutorial:primer)
 - [创建一个 Fabric 项目](https://fabricmc.net/wiki/zh_cn:tutorial:setup)
-- [[为你的 Fabric 项目添加「丝绸开发库」依赖（开发中）|zh_cn:project:maven]]
+- [[为你的 Fabric 项目添加「丝绸开发库」依赖|zh_cn:project:maven]]
 
 ## 丝绸开发基础
 - [[阅读开发代码（开发中）|placeholder]]
