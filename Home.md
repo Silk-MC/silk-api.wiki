@@ -7,5 +7,5 @@ If you would like to support the Silk API, please consider contributing to our [
 > Notice something missing? Head to our discord to provide feedback: https://discord.com/invite/ZJuQyH2RBz
 
 ## Find your localization development guide
-- English (US) : [Silk API Development Guide](wiki/en_us:home)
-- 简体中文（中国大陆）: [「丝绸开发库」开发指南](wiki/zh_cn:home)
+- English (US) : [[Silk API Development Guide|en_us:home]]
+- 简体中文（中国大陆）: [[「丝绸开发库」开发指南|zh_cn:home]]
