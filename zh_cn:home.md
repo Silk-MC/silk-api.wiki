@@ -68,7 +68,7 @@
 - [熟练实用各种实用工具（开发中）](https://github.com/Silk-MC/Silk-API/wiki/placeholder)
 
 ## 生成
-- [了解如何像 Mojang 一样使用代码生成资源包（开发中）](https://github.com/Silk-MC/Silk-API/wiki/placeholder)
+- [像 Mojang 一样使用代码生成资源包（开发中）](https://github.com/Silk-MC/Silk-API/wiki/placeholder)
 - ### 数据包
 	- [配方生成（开发中）](https://github.com/Silk-MC/Silk-API/wiki/placeholder)
 		- [带 NBT 配方生成（开发中）](https://github.com/Silk-MC/Silk-API/wiki/placeholder)
