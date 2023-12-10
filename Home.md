@@ -4,5 +4,5 @@ Take a look at our wiki pages below to learn how to use the Silk API for mod dev
 > Notice something missing? Head to our discord to provide feedback: https://discord.com/invite/ZJuQyH2RBz
 
 ## Find your localization development guide
-- en_us : [English (US)](readme/README.en_us.md)
-- zh_cn : [简体中文（中国大陆）](readme/README.zh_cn.md)
+- English (US) : [Silk API Development Guide](readme/README.en_us.md)
+- 简体中文（中国大陆）: [丝绸开发库开发指南](readme/README.zh_cn.md)
