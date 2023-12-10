@@ -62,12 +62,25 @@
 - [创建个性化标签页（开发中）](https://github.com/Silk-MC/Silk-API/wiki/placeholder)
 
 ## 杂项
-- [（开发中）](https://github.com/Silk-MC/Silk-API/wiki/placeholder)
+- [添加声音事件、粒子效果、状态效果……（开发中）](https://github.com/Silk-MC/Silk-API/wiki/placeholder)
+- [让你的模组可以自动更新（开发中）](https://github.com/Silk-MC/Silk-API/wiki/placeholder)
+- [为你的模组创建单独的资源包（开发中）](https://github.com/Silk-MC/Silk-API/wiki/placeholder)
+- [熟练实用各种实用工具（开发中）](https://github.com/Silk-MC/Silk-API/wiki/placeholder)
 
 ## 生成
 - [了解如何像 Mojang 一样使用代码生成资源包（开发中）](https://github.com/Silk-MC/Silk-API/wiki/placeholder)
 - ### 数据包
+	- [配方生成（开发中）](https://github.com/Silk-MC/Silk-API/wiki/placeholder)
+		- [带 NBT 配方生成（开发中）](https://github.com/Silk-MC/Silk-API/wiki/placeholder)
+	- [战利品表生成（开发中）](https://github.com/Silk-MC/Silk-API/wiki/placeholder)
+	- [进度生成（开发中）](https://github.com/Silk-MC/Silk-API/wiki/placeholder)
+		- [拓展进度条件标准（开发中）](https://github.com/Silk-MC/Silk-API/wiki/placeholder)
+	- [标签生成（开发中）](https://github.com/Silk-MC/Silk-API/wiki/placeholder)
 	- #### 世界生成
-		- [（开发中）](https://github.com/Silk-MC/Silk-API/wiki/placeholder)
+		- [地物（开发中）](https://github.com/Silk-MC/Silk-API/wiki/placeholder)
+		- [生物群系（开发中）](https://github.com/Silk-MC/Silk-API/wiki/placeholder)
+		- [世界预设（开发中）](https://github.com/Silk-MC/Silk-API/wiki/placeholder)
+		- [区块生成器（开发中）](https://github.com/Silk-MC/Silk-API/wiki/placeholder)
 - ### 资源包
-	- [（开发中）](https://github.com/Silk-MC/Silk-API/wiki/placeholder)
+	- [语言文件生成（开发中）](https://github.com/Silk-MC/Silk-API/wiki/placeholder)
+	- [模型生成（开发中）](https://github.com/Silk-MC/Silk-API/wiki/placeholder)
