@@ -15,4 +15,4 @@
 ## 构建项目
 - [了解 Fabric 创作](https://fabricmc.net/wiki/zh_cn:tutorial:start)
 - [创建一个 Fabric 项目](https://fabricmc.net/wiki/zh_cn:tutorial:setup)
-- [为你的 Fabric 项目添加「丝绸开发库」依赖]()
+- [为你的 Fabric 项目添加「丝绸开发库」依赖 (开发中)](https://github.com/Silk-MC/Silk-API/wiki/placeholder)
