@@ -18,69 +18,69 @@
 - [[为你的 Fabric 项目添加「丝绸开发库」依赖（开发中）|zh_cn:project:maven]]
 
 ## 丝绸开发基础
-- [阅读开发代码（开发中）](wiki/placeholder)
-- [逻辑端、客户端与数据生成（开发中）](wiki/placeholder)
-- [丝绸注册器（开发中）](wiki/placeholder)
-- [模组数据与模组主类（开发中）](wiki/placeholder)
+- [[阅读开发代码（开发中）|placeholder]]
+- [[逻辑端、客户端与数据生成（开发中）|placeholder]]
+- [[丝绸注册器（开发中）|placeholder]]
+- [[模组数据与模组主类（开发中）|placeholder]]
 
 ## 物品
-- [添加一件物品（开发中）](wiki/placeholder)
-- [添加一个物品组（开发中）](wiki/placeholder)
-- [添加一套盔甲（开发中）](wiki/placeholder)
-- [添加一套工具（开发中）](wiki/placeholder)
-- [添加一件远程武器（开发中）](wiki/placeholder)
-- [让物品使用自定义的附魔列表（开发中）](wiki/placeholder)
-- [让物品具有套装效果（开发中）](wiki/placeholder)
-- [设置物品的自定义属性（开发中）](wiki/placeholder)
+- [[添加一件物品（开发中）|placeholder]]
+- [[添加一个物品组（开发中）|placeholder]]
+- [[添加一套盔甲（开发中）|placeholder]]
+- [[添加一套工具（开发中）|placeholder]]
+- [[添加一件远程武器（开发中）|placeholder]]
+- [[让物品使用自定义的附魔列表（开发中）|placeholder]]
+- [[让物品具有套装效果（开发中）|placeholder]]
+- [[设置物品的自定义属性（开发中）|placeholder]]
 
 ## 方块
-- [添加一个方块（开发中）](wiki/placeholder)
-	- [添加一个可种植块（开发中）](wiki/placeholder)
-	- [添加一个可传播泥土块（开发中）](wiki/placeholder)
-	- [添加一个感染源块（开发中）](wiki/placeholder)
-	- [添加一个枝干块（开发中）](wiki/placeholder)
-	- [添加一个液体容器块（开发中）](wiki/placeholder)
-- [设置方块的自定义属性（开发中）](wiki/placeholder)
-- [用于实现其他功能的拓展方块标签（开发中）](wiki/placeholder)
+- [[添加一个方块（开发中）|placeholder]]
+	- [[添加一个可种植块（开发中）|placeholder]]
+	- [[添加一个可传播泥土块（开发中）|placeholder]]
+	- [[添加一个感染源块（开发中）|placeholder]]
+	- [[添加一个枝干块（开发中）|placeholder]]
+	- [[添加一个液体容器块（开发中）|placeholder]]
+- [[设置方块的自定义属性（开发中）|placeholder]]
+- [[用于实现其他功能的拓展方块标签（开发中）|placeholder]]
 
 ## 实体
-- [添加一个生物（开发中）](wiki/placeholder)
-	- [设置生物的行为（开发中）](wiki/placeholder)
-	- [设置生物的生成逻辑（开发中）](wiki/placeholder)
-- [添加一个弹射物（开发中）](wiki/placeholder)
-- [用于实现其他功能的扩展实体标签（开发中）](wiki/placeholder)
+- [[添加一个生物（开发中）|placeholder]]
+	- [[设置生物的行为（开发中）|placeholder]]
+	- [[设置生物的生成逻辑（开发中）|placeholder]]
+- [[添加一个弹射物（开发中）|placeholder]]
+- [[用于实现其他功能的扩展实体标签（开发中）|placeholder]]
 
 ## 配置
-- [了解配置系统（开发中）](wiki/placeholder)
-- [创建一个配置（开发中）](wiki/placeholder)
-	- [写入配置文件（开发中）](wiki/placeholder)
-	- [读取配置信息（开发中）](wiki/placeholder)
+- [[了解配置系统（开发中）|placeholder]]
+- [[创建一个配置（开发中）|placeholder]]
+	- [[写入配置文件（开发中）|placeholder]]
+	- [[读取配置信息（开发中）|placeholder]]
 
 ## 屏幕
-- [创建一个屏幕（开发中）](wiki/placeholder)
-- [创建个性化模组页（开发中）](wiki/placeholder)
-- [创建个性化标签页（开发中）](wiki/placeholder)
+- [[创建一个屏幕（开发中）|placeholder]]
+- [[创建个性化模组页（开发中）|placeholder]]
+- [[创建个性化标签页（开发中）|placeholder]]
 
 ## 杂项
-- [添加声音事件、粒子效果、状态效果……（开发中）](wiki/placeholder)
-- [让你的模组可以自动更新（开发中）](wiki/placeholder)
-- [为你的模组创建单独的资源包（开发中）](wiki/placeholder)
-- [熟练实用各种实用工具（开发中）](wiki/placeholder)
+- [[添加声音事件、粒子效果、状态效果……（开发中）|placeholder]]
+- [[让你的模组可以自动更新（开发中）|placeholder]]
+- [[为你的模组创建单独的资源包（开发中）|placeholder]]
+- [[熟练实用各种实用工具（开发中）|placeholder]]
 
 ## 生成
-- [像 Mojang 一样使用代码生成资源包（开发中）](wiki/placeholder)
+- [[像 Mojang 一样使用代码生成资源包（开发中）|placeholder]]
 - ### 数据包
-	- [配方生成（开发中）](wiki/placeholder)
-		- [带 NBT 的配方生成（开发中）](wiki/placeholder)
-	- [战利品表生成（开发中）](wiki/placeholder)
-	- [进度生成（开发中）](wiki/placeholder)
-		- [拓展进度条件标准（开发中）](wiki/placeholder)
-	- [标签生成（开发中）](wiki/placeholder)
+	- [[配方生成（开发中）|placeholder]]
+		- [[带 NBT 的配方生成（开发中）|placeholder]]
+	- [[战利品表生成（开发中）|placeholder]]
+	- [[进度生成（开发中）|placeholder]]
+		- [[拓展进度条件标准（开发中）|placeholder]]
+	- [[标签生成（开发中）|placeholder]]
 	- #### 世界生成
-		- [地物（开发中）](wiki/placeholder)
-		- [生物群系（开发中）](wiki/placeholder)
-		- [世界预设（开发中）](wiki/placeholder)
-		- [区块生成器（开发中）](wiki/placeholder)
+		- [[地物（开发中）|placeholder]]
+		- [[生物群系（开发中）|placeholder]]
+		- [[世界预设（开发中）|placeholder]]
+		- [[区块生成器（开发中）|placeholder]]
 - ### 资源包
-	- [语言文件生成（开发中）](wiki/placeholder)
-	- [模型生成（开发中）](wiki/placeholder)
+	- [[语言文件生成（开发中）|placeholder]]
+	- [[模型生成（开发中）|placeholder]]
