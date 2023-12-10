@@ -51,7 +51,10 @@
 - [用于实现其他功能的扩展实体标签（开发中）](https://github.com/Silk-MC/Silk-API/wiki/placeholder)
 
 ## 配置
-- [（开发中）](https://github.com/Silk-MC/Silk-API/wiki/placeholder)
+- [了解配置系统（开发中）](https://github.com/Silk-MC/Silk-API/wiki/placeholder)
+- [添加一个配置（开发中）](https://github.com/Silk-MC/Silk-API/wiki/placeholder)
+	- [写入配置文件（开发中）](https://github.com/Silk-MC/Silk-API/wiki/placeholder)
+	- [读取配置信息（开发中）](https://github.com/Silk-MC/Silk-API/wiki/placeholder)
 
 ## 屏幕
 - [（开发中）](https://github.com/Silk-MC/Silk-API/wiki/placeholder)
