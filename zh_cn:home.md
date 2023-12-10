@@ -52,12 +52,14 @@
 
 ## 配置
 - [了解配置系统（开发中）](https://github.com/Silk-MC/Silk-API/wiki/placeholder)
-- [添加一个配置（开发中）](https://github.com/Silk-MC/Silk-API/wiki/placeholder)
+- [创建一个配置（开发中）](https://github.com/Silk-MC/Silk-API/wiki/placeholder)
 	- [写入配置文件（开发中）](https://github.com/Silk-MC/Silk-API/wiki/placeholder)
 	- [读取配置信息（开发中）](https://github.com/Silk-MC/Silk-API/wiki/placeholder)
 
 ## 屏幕
-- [（开发中）](https://github.com/Silk-MC/Silk-API/wiki/placeholder)
+- [创建一个屏幕（开发中）](https://github.com/Silk-MC/Silk-API/wiki/placeholder)
+- [创建个性化模组页（开发中）](https://github.com/Silk-MC/Silk-API/wiki/placeholder)
+- [创建个性化标签页（开发中）](https://github.com/Silk-MC/Silk-API/wiki/placeholder)
 
 ## 杂项
 - [（开发中）](https://github.com/Silk-MC/Silk-API/wiki/placeholder)
