@@ -5,7 +5,7 @@
 此指南中的部分可能过时或还在撰写中，所以如果想要获取最新的使用方法可能还是要阅读源码。
 
 来错了地方？看看这些页面是不是你想去的：
-- English (US) : [Silk API Development Guide](https://github.com/Silk-MC/Silk-API/wiki/Silk-API-Development-Guide)
+- English (US) : [Silk API Development Guide](https://github.com/Silk-MC/Silk-API/wiki/en_us:home)
 
 如果想要为「丝绸开发库」做贡献的话请一定要去看看我们的 [Discord](https://discord.com/invite/ZJuQyH2RBz)，
 或者前往 [Patreon](https://www.patreon.com/GameGeek_Saikel) 或 [爱发电](https://afdian.net/a/GameGeek_Saikel) 支持我们！
