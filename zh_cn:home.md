@@ -13,6 +13,12 @@
 ---
 
 ## 构建项目
-- [了解 Fabric 创作](https://fabricmc.net/wiki/zh_cn:tutorial:start)
+- [了解 Fabric 创作](https://fabricmc.net/wiki/zh_cn:tutorial:primer)
 - [创建一个 Fabric 项目](https://fabricmc.net/wiki/zh_cn:tutorial:setup)
-- [为你的 Fabric 项目添加「丝绸开发库」依赖 (开发中)](https://github.com/Silk-MC/Silk-API/wiki/placeholder)
+- [为你的 Fabric 项目添加「丝绸开发库」依赖（开发中）](https://github.com/Silk-MC/Silk-API/wiki/placeholder)
+
+## 丝绸开发基础
+- [阅读开发代码（开发中）](https://github.com/Silk-MC/Silk-API/wiki/placeholder)
+- [逻辑端、客户端与数据生成（开发中）](https://github.com/Silk-MC/Silk-API/wiki/placeholder)
+- [丝绸注册器（开发中）](https://github.com/Silk-MC/Silk-API/wiki/placeholder)
+- [模组主类（开发中）](https://github.com/Silk-MC/Silk-API/wiki/placeholder)
