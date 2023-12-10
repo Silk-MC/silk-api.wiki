@@ -44,7 +44,10 @@
 - [用于实现其他功能的拓展方块标签（开发中）](https://github.com/Silk-MC/Silk-API/wiki/placeholder)
 
 ## 实体
-- [（开发中）](https://github.com/Silk-MC/Silk-API/wiki/placeholder)
+- [添加一个生物（开发中）](https://github.com/Silk-MC/Silk-API/wiki/placeholder)
+	- [设置生物的行为（开发中）](https://github.com/Silk-MC/Silk-API/wiki/placeholder)
+	- [设置生物的生成逻辑（开发中）](https://github.com/Silk-MC/Silk-API/wiki/placeholder)
+- [添加一个弹射物（开发中）](https://github.com/Silk-MC/Silk-API/wiki/placeholder)
 
 ## 配置
 - [（开发中）](https://github.com/Silk-MC/Silk-API/wiki/placeholder)
