@@ -42,4 +42,8 @@
 - [（开发中）](https://github.com/Silk-MC/Silk-API/wiki/placeholder)
 
 ## 生成
-- [（开发中）](https://github.com/Silk-MC/Silk-API/wiki/placeholder)
+- [了解如何像 Mojang 一样使用代码生成资源包（开发中）](https://github.com/Silk-MC/Silk-API/wiki/placeholder)
+- ### 数据包
+	- #### 世界生成
+		- [（开发中）](https://github.com/Silk-MC/Silk-API/wiki/placeholder)
+- **资源包**
