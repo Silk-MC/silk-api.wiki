@@ -71,7 +71,7 @@
 - [像 Mojang 一样使用代码生成资源包（开发中）](https://github.com/Silk-MC/Silk-API/wiki/placeholder)
 - ### 数据包
 	- [配方生成（开发中）](https://github.com/Silk-MC/Silk-API/wiki/placeholder)
-		- [带 NBT 配方生成（开发中）](https://github.com/Silk-MC/Silk-API/wiki/placeholder)
+		- [带 NBT 的配方生成（开发中）](https://github.com/Silk-MC/Silk-API/wiki/placeholder)
 	- [战利品表生成（开发中）](https://github.com/Silk-MC/Silk-API/wiki/placeholder)
 	- [进度生成（开发中）](https://github.com/Silk-MC/Silk-API/wiki/placeholder)
 		- [拓展进度条件标准（开发中）](https://github.com/Silk-MC/Silk-API/wiki/placeholder)
