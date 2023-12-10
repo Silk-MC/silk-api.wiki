@@ -24,7 +24,13 @@
 - [模组数据与模组主类（开发中）](https://github.com/Silk-MC/Silk-API/wiki/placeholder)
 
 ## 物品
-- [（开发中）](https://github.com/Silk-MC/Silk-API/wiki/placeholder)
+- [添加一件物品（开发中）](https://github.com/Silk-MC/Silk-API/wiki/placeholder)
+- [添加一个物品组（开发中）](https://github.com/Silk-MC/Silk-API/wiki/placeholder)
+- [添加一套盔甲（开发中）](https://github.com/Silk-MC/Silk-API/wiki/placeholder)
+- [添加一套工具（开发中）](https://github.com/Silk-MC/Silk-API/wiki/placeholder)
+- [添加一件远程武器（开发中）](https://github.com/Silk-MC/Silk-API/wiki/placeholder)
+- [让物品使用自定义的附魔列表（开发中）](https://github.com/Silk-MC/Silk-API/wiki/placeholder)
+- [让物品具有套装效果（开发中）](https://github.com/Silk-MC/Silk-API/wiki/placeholder)
 
 ## 方块
 - [（开发中）](https://github.com/Silk-MC/Silk-API/wiki/placeholder)
@@ -46,4 +52,5 @@
 - ### 数据包
 	- #### 世界生成
 		- [（开发中）](https://github.com/Silk-MC/Silk-API/wiki/placeholder)
-- **资源包**
+- ### 资源包
+	- [（开发中）](https://github.com/Silk-MC/Silk-API/wiki/placeholder)
