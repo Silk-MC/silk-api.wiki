@@ -47,6 +47,8 @@
 - [[添加一个生物（开发中）|placeholder]]
 	- [[设置生物的行为（开发中）|placeholder]]
 	- [[设置生物的生成逻辑（开发中）|placeholder]]
+	- [[设置生物的模型（开发中）|placeholder]]
+	- [[设置生物的动画（开发中）|placeholder]]
 - [[添加一个弹射物（开发中）|placeholder]]
 - [[用于实现其他功能的扩展实体标签（开发中）|placeholder]]
 
