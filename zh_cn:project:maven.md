@@ -4,7 +4,8 @@
 
 ## 添加依赖
 
-在添加依赖之前，你需要先在 `build.gradle` 中添加 maven 储存库：
+在添加依赖之前，你需要先在 `build.gradle` 中添加 Maven 储存库：
+
 ```
 repositories {
 	...
@@ -16,5 +17,15 @@ repositories {
 			password = System.getenv("GITHUB_TOKEN")
 		}
 	}
+}
+```
+
+之后，我们再在 `build.gradle` 中添加「丝绸开发库」依赖：
+
+```
+dependencies {
+	···
+
+	modImplementation 'pers.saikel0rado1iu:silk-api:${project.silk_version}'
 }
 ```
