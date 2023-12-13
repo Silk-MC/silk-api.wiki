@@ -88,7 +88,6 @@ repositories {
 ```
 
 - 将 GITHUB_ACTOR 的值设置为你的用户名，注意，不是名称。如 Xiao-Ming
-
 - 将 GITHUB_TOKEN 设置为你生成的 TOKEN。如 ghp_ABCDEFGabcdefg1234567890
 
 > [!NOTE]
