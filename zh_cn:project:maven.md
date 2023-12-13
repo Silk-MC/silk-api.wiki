@@ -8,10 +8,8 @@
 
 在添加依赖之前，你需要先在 `build.gradle` 中添加 Maven 储存库：
 
-```
+```gradle
 repositories {
-	...
-	
 	maven {
 		url = "https://maven.pkg.github.com/silk-mc/silk-api"
 		credentials {
@@ -24,17 +22,15 @@ repositories {
 
 之后，我们再在 `build.gradle` 中添加「丝绸开发库」依赖：
 
-```
+```gradle
 dependencies {
-	···
-
 	modImplementation "pers.saikel0rado1iu:silk-api:${project.silk_version}"
 }
 ```
 
 最后，我们在 `gradle.properties` 中设置 `${project.silk_version}`
 
-```
+```properties
 # 将 1.20-0.1.2 替换为想要依赖的「丝绸开发库」版本
 silk_version=1.20-0.1.2
 ```
@@ -59,10 +55,8 @@ silk_version=1.20-0.1.2
 
 第一种方式：项目不需要公开，只在私人设备中去编写代码和使用 TOKEN，修改 `build.gradle`。（不推荐）
 
-```
+```gradle
 repositories {
-	...
-	
 	maven {
 		url = "https://maven.pkg.github.com/silk-mc/silk-api"
 		credentials {
@@ -77,10 +71,8 @@ repositories {
 
 第二种方式：在你的系统里添加 GITHUB_ACTOR 和 GITHUB_TOKEN 两个环境变量，这两个环境变量要与 `build.gradle` 中储存库凭据对应。
 
-```
+```gradle
 repositories {
-	...
-	
 	maven {
 		url = "https://maven.pkg.github.com/silk-mc/silk-api"
 		credentials {
