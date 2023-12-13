@@ -55,7 +55,7 @@ silk_version=1.20-0.1.2
 
 **在我们生成了令牌之后，有两种方式去设置令牌：**
 
-第一种方式：项目不需要公开，只在私人设备中去编写代码和使用 TOKEN，修改 `build.gradle`。（不推荐）
+第一种方式：项目不需要公开，只在私人设备中去编写代码和使用 TOKEN。我们需要修改 `build.gradle`。（不推荐）
 
 ```gradle
 repositories {
@@ -65,7 +65,7 @@ repositories {
 			// 将 username 设置为你的用户名，不是名称。如 username = "Xiao-Ming"
 			username = 你的用户名
 			// 将 password 设置为你生成的 TOKEN。如 password = "ghp_ABCDEFGabcdefg1234567890"
-			password = 你生成 TOKEN
+			password = 你生成的 TOKEN
 		}
 	}
 }
