@@ -75,8 +75,31 @@ repositories {
 }
 ```
 
-第二种方式：在你的系统里添加 GITHUB_ACTOR 和 GITHUB_TOKEN 两个环境变量。
+第二种方式：在你的系统里添加 GITHUB_ACTOR 和 GITHUB_TOKEN 两个环境变量，这两个环境变量要与 `build.gradle` 中储存库凭据对应。
+
+```
+repositories {
+	...
+	
+	maven {
+		url = "https://maven.pkg.github.com/silk-mc/silk-api"
+		credentials {
+			// "GITHUB_ACTOR" 与环境变量中的 GITHUB_ACTOR 变量名一致
+			username = System.getenv("GITHUB_ACTOR")
+			// "GITHUB_TOKEN" 与环境变量中的 GITHUB_TOKEN 变量名一致
+			password = System.getenv("GITHUB_TOKEN")
+		}
+	}
+}
+```
 
 - 将 GITHUB_ACTOR 的值设置为你的用户名，注意，不是名称。如 Xiao-Ming
 
 - 将 GITHUB_TOKEN 设置为你生成的 TOKEN。如 ghp_ABCDEFGabcdefg1234567890
+
+> [!NOTE]
+> 在执行完步骤后，需要重新启动项目并重新构建 Gradle 才能正常识别设置的令牌
+
+<br>
+
+至此，「丝绸开发库」依赖添加完毕。
