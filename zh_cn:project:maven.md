@@ -33,5 +33,6 @@ dependencies {
 最后，我们在 `gradle.properties` 中设置 `${project.silk_version}`
 
 ```
+# 将 1.20-0.1.2 替换为想要依赖的「丝绸开发库」版本
 silk_version=1.20-0.1.2
 ```
