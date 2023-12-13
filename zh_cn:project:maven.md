@@ -26,6 +26,12 @@ repositories {
 dependencies {
 	···
 
-	modImplementation 'pers.saikel0rado1iu:silk-api:${project.silk_version}'
+	modImplementation "pers.saikel0rado1iu:silk-api:${project.silk_version}"
 }
+```
+
+最后，我们在 `gradle.properties` 中设置 `${project.silk_version}`
+
+```
+silk_version=1.20-0.1.2
 ```
