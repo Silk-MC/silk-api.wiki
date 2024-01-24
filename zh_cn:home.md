@@ -67,6 +67,7 @@
 ## 杂项
 - [[添加声音事件、粒子效果、状态效果……（开发中）|placeholder]]
 - [[让你的模组可以自动更新（开发中）|placeholder]]
+- [[让你的模组世界可以进行升级（开发中）|placeholder]]
 - [[为你的模组创建单独的资源包（开发中）|placeholder]]
 - [[熟练实用各种实用工具（开发中）|placeholder]]
 
@@ -87,3 +88,11 @@
 - ### 资源包
 	- [[语言文件生成（开发中）|placeholder]]
 	- [[模型生成（开发中）|placeholder]]
+
+## 系统
+- [[了解丝绸高级系统工具（开发中）|placeholder]]
+- [[模组通（开发中）|placeholder]]
+- [[丝绸注册器（开发中）|placeholder]]
+- [[丝绸配置系统（开发中）|placeholder]]
+- [[模组更新器（开发中）|placeholder]]
+- [[世界升级器（开发中）|placeholder]]
